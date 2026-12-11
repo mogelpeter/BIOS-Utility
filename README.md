@@ -2,7 +2,14 @@
 
 A utility to backup and restore BIOS settings using AFUWINx64. This script allows you to create a backup of your BIOS settings and restore them when needed.
 
-![Stable](https://img.shields.io/badge/status-stable-brightgreen) 
+[![Release](https://img.shields.io/github/v/release/mogelpeter/BIOS-Utility?style=flat-square&color=2b6cb0)](https://github.com/mogelpeter/BIOS-Utility/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mogelpeter/BIOS-Utility/total?style=flat-square&color=2f855a)](https://github.com/mogelpeter/BIOS-Utility/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-718096?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows-4a5568?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/status-stable-b7791f?style=flat-square)](#)
+[![Written in](https://img.shields.io/badge/written%20in-Python%20%2B%20Batch-b7791f?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+[![Discord user](https://img.shields.io/badge/Discord-%40mogelpeter-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
 
 ![Discord](https://dcbadge.limes.pink/api/shield/741265873779818566?compact=true)
 
